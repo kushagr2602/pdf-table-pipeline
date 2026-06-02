@@ -1,0 +1,29 @@
+{
+  "output_dir": "output",
+  "flag_file": "quality_flags.csv",
+  "extraction": {
+    "min_rows": 2,
+    "min_cols": 2,
+    "header_row": 0
+  },
+  "cleaning": {
+    "strip_whitespace": true,
+    "normalize_headers": true,
+    "drop_empty_rows": true,
+    "drop_empty_cols": true,
+    "fill_merged_cells": true,
+    "coerce_numeric": true
+  },
+  "validation": {
+    "required_columns": [],
+    "not_null_columns": [],
+    "unique_columns": [],
+    "value_ranges": {},
+    "regex_patterns": {}
+  },
+  "deduplication": {
+    "strategy": "exact",
+    "subset_cols": [],
+    "keep": "first"
+  }
+}
